@@ -1,18 +1,58 @@
+
 <!DOCTYPE html>
-<html lang="en">
+<html lang="de">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Note'teryx</title>
+    <title>Note-teryx</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1><center>Note-teryx</center></h1>
-    <h2><center>lass deine kreativität freien lauf und erstelle deine eigenen Notizen!</center></h2>
-    <div class="box">
-  <p>Inhalt der Box</p>
-</div>
 
+    <header>
+        <h1>Note-teryx</h1>
+        <button>⚙ Einstellungen</button>
+    </header>
+
+    <div class="container">
+
+        <!-- Linke Seitenleiste -->
+        <aside class="sidebar">
+
+            <div class="sidebar-header">
+                <h3>Dateien</h3>
+                <button>＋</button>
+            </div>
+
+            <div class="folder">📁 Schule</div>
+            <div class="note">Mathematik</div>
+            <div class="note">Informatik</div>
+
+            <div class="folder">📁 Privat</div>
+            <div class="folder">📁 Projekte</div>
+
+        </aside>
+
+        <!-- Rechter Schreibbereich -->
+        <main class="workspace">
+
+            <div class="toolbar">
+                <button>H1</button>
+                <button><b>B</b></button>
+                <button><i>I</i></button>
+                <button><u>U</u></button>
+                <button>☷</button>
+            </div>
+
+            <div class="editor">
+                <input type="text" placeholder="Titel deiner Notiz">
+
+                <textarea placeholder="Schreibe hier deine Notizen ..."></textarea>
+            </div>
+
+        </main>
+
+    </div>
 
 </body>
 </html>
