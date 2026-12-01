@@ -10,7 +10,6 @@ body {
     font-family: Arial, sans-serif;
 }
 
-/* Oberer Header */
 header {
     height: 65px;
     background-color: #18181f;
@@ -26,13 +25,11 @@ h1 {
     font-size: 25px;
 }
 
-/* Hauptlayout */
 .container {
     display: flex;
     height: calc(100vh - 65px);
 }
 
-/* Linke Seitenleiste */
 .sidebar {
     width: 230px;
     background-color: #18181f;
@@ -66,7 +63,6 @@ h1 {
     background-color: #30203e;
 }
 
-/* Rechter Arbeitsbereich */
 .workspace {
     flex: 1;
     display: flex;
@@ -74,7 +70,6 @@ h1 {
     min-width: 0;
 }
 
-/* Werkzeugleiste */
 .toolbar {
     display: flex;
     gap: 8px;
@@ -82,7 +77,6 @@ h1 {
     border-bottom: 1px solid #39333f;
 }
 
-/* Buttons */
 button {
     background-color: #25252e;
     color: white;
@@ -96,7 +90,6 @@ button:hover {
     background-color: #8a2be2;
 }
 
-/* Notizbereich */
 .editor {
     padding: 30px;
     flex: 1;
